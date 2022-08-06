@@ -7,3 +7,5 @@
 
 ![This is me focusing my attention.](https://github.com/DennisL9/user-help-dennis/blob/main/3yVwA.jpg)
 
+[dennis.litwin@gmail.com](mailto:dennis.litwin@gmail.com)
+
