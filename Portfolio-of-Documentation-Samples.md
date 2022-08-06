@@ -2,6 +2,11 @@
 ## Document Subtitle
 ### Here is my documentation.
 
+# Table of Contents
+1. [Title 1](#title-of-my-document)
+2. [My Topic Subtitle](my-document-subtitle)
+
+
 |Column 1|Column 2|Column 3|Column 4|
 ---|---|---|---
 
