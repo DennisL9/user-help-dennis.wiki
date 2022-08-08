@@ -10,6 +10,10 @@
 |Column 1|Column 2|Column 3|Column 4|
 ---|---|---|---
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Esvq0MYiCuQ">
+<img src ="https://img.youtube.com/vi/Z-Esvq0MYiCuQ.jpg"
+
 ![This is me focusing my attention.](https://github.com/DennisL9/user-help-dennis/blob/main/3yVwA.jpg)
 
 [dennis.litwin@gmail.com](mailto:dennis.litwin@gmail.com)
